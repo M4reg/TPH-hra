@@ -73,3 +73,11 @@ Plugins/**/Intermediate/*
 
 # Cache files for the editor to use
 DerivedDataCache/*
+
+# Local AI & MCP client configs
+.mcp.json
+.gemini/
+.cursor/
+.vscode/
+.codex/
+.agents/
